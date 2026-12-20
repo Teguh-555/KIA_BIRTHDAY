@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="850" viewBox="0 0 700 850">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7dce9"/><stop offset="1" stop-color="#fff8f5"/></linearGradient></defs>
+<rect width="700" height="850" fill="url(#g)"/>
+<circle cx="350" cy="330" r="150" fill="#d895b5" opacity=".25"/>
+<path d="M210 650 Q350 470 490 650" fill="none" stroke="#d895b5" stroke-width="22" stroke-linecap="round" opacity=".55"/>
+<text x="350" y="365" text-anchor="middle" font-family="Georgia,serif" font-size="90" fill="#d895b5">♡</text>
+<text x="350" y="735" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" fill="#806477">Your favorite photo</text>
+<text x="350" y="780" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#a58d9e">Replace with your own photo</text>
+</svg>

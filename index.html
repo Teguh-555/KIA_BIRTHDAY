@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f6">
+  <meta name="description" content="A little birthday surprise made with love.">
+  <title>Happy Birthday, Kia ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loadingScreen" class="loading-screen" aria-label="Memuat kejutan ulang tahun">
+    <div class="loader-heart">♡</div><p>Preparing a little surprise for Kia...</p>
+    <div class="loader-track"><span></span></div>
+  </div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div id="decorations" class="decorations" aria-hidden="true"></div>
+
+  <div id="opening" class="opening-screen">
+    <div class="opening-card">
+      <div class="tiny-stars" aria-hidden="true">✦　·　✧　·　✦</div>
+      <div class="envelope-wrap" aria-hidden="true">
+        <div class="envelope">
+          <div class="envelope-back"></div>
+          <div class="letter-peek">♡</div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <span class="envelope-heart">♡</span>
+        </div>
+        <span class="envelope-sparkle sparkle-a">✧</span>
+        <span class="envelope-sparkle sparkle-b">✦</span>
+      </div>
+      <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+      <h1>Hey, <span>Kia!</span></h1>
+      <p class="opening-copy">Ada kejutan kecil yang sudah disiapkan untuk hari spesialmu...</p>
+      <button id="openSurprise" class="button button-primary">Open Your Surprise <span>♡</span></button>
+      <p class="opening-note">made with a little love & lots of wishes</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Kembali ke awal">little<span>joy</span> ♡</a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="#home">Home</a><a href="#countdown">Countdown</a><a href="#gallery">Memories</a>
+      <a href="#letter">Letter</a><a href="#wish">Make a Wish</a>
+    </nav>
+    <button id="musicToggle" class="music-toggle" aria-label="Putar atau jeda musik" title="Putar / jeda musik">
+      <span class="equalizer"><i></i><i></i><i></i><i></i></span><span id="musicLabel">Add your music</span>
+    </button>
+  </header>
+
+  <div class="floating-player" id="floatingPlayer">
+    <button id="floatingMusicToggle" class="player-play" aria-label="Putar musik">▶</button>
+    <div class="player-meta"><strong id="playerTrack">Birthday soundtrack</strong><span id="playerStatus">Tambahkan MP3 untuk memutar musik</span></div>
+    <div class="player-visualizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <label class="volume-control" aria-label="Volume musik"><span>♪</span><input id="musicVolume" type="range" min="0" max="1" step="0.05" value="0.35"></label>
+  </div>
+
+  <main id="mainContent">
+    <section id="home" class="hero section-shell">
+      <div class="hero-copy reveal">
+        <span class="pill"><span class="pill-dot"></span> TODAY IS YOUR DAY</span>
+        <p class="script-kicker">a little celebration for</p>
+        <h2>Happy Birthday,<br><span id="heroName">Someone Special</span><span class="pink-heart"> ♡</span></h2>
+        <p id="heroSubtitle" class="hero-subtitle">Today is all about you. I hope your day is as beautiful as your smile.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#countdown">Discover Your Surprise <span>→</span></a>
+          <span class="handwritten">you deserve all the good things</span>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="hero-halo"></div>
+        <div class="photo-frame hero-photo">
+          <img id="mainPhoto" src="assets/images/main-photo.svg" alt="Foto spesial" onerror="this.src='assets/images/photo-placeholder.svg'">
+          <span class="photo-sticker sticker-heart">♡</span>
+          <span class="photo-sticker sticker-star">✦</span>
+        </div>
+        <div class="hero-note note-top">the sweetest day ✿</div>
+        <div class="hero-note note-bottom">stay lovely!</div>
+        <span class="hero-flower">✿</span><span class="hero-sparkle">✧</span>
+      </div>
+      <a href="#countdown" class="scroll-cue" aria-label="Gulir ke bawah"><span></span> SCROLL A LITTLE</a>
+    </section>
+
+    <section id="countdown" class="countdown-section section-shell">
+      <div class="section-heading reveal">
+        <span class="section-kicker">A DATE TO REMEMBER</span>
+        <h2>Counting the <em>happy moments</em></h2>
+        <p>Because a day as lovely as you deserves its own little countdown.</p>
+      </div>
+      <div class="countdown-card reveal">
+        <div class="countdown-decoration">✿</div>
+        <div id="countdownGrid" class="countdown-grid">
+          <div class="time-box"><strong id="days">00</strong><span>Days</span></div>
+          <b class="time-colon">:</b>
+          <div class="time-box"><strong id="hours">00</strong><span>Hours</span></div>
+          <b class="time-colon">:</b>
+          <div class="time-box"><strong id="minutes">00</strong><span>Minutes</span></div>
+          <b class="time-colon">:</b>
+          <div class="time-box"><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+        <p id="countdownMessage" class="countdown-message">A little more time until your special day ♡</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-section section-shell">
+      <div class="section-heading reveal">
+        <span class="section-kicker">LITTLE MOMENTS, BIG SMILES</span>
+        <h2>Little <em>moments of you</em></h2>
+        <p>Some moments deserve to be kept a little closer.</p>
+      </div>
+      <div id="galleryGrid" class="gallery-grid scrapbook-grid"></div>
+      <p class="scrapbook-note">collected little smiles & lovely moments ✿</p>
+      <p class="gallery-footnote">♡ tap a picture to see it a little closer ♡</p>
+    </section>
+
+    <section id="letter" class="letter-section section-shell">
+      <div class="letter-intro reveal">
+        <span class="section-kicker">WORDS FROM THE HEART</span>
+        <h2>A little letter <em>for you</em></h2>
+        <p>There are a few things I wanted to say on your special day.</p>
+      </div>
+      <div class="letter-stage reveal">
+        <div class="letter-envelope" aria-hidden="true">
+          <div class="letter-envelope-back"></div>
+          <div class="letter-paper-preview"><span>For you, ♡</span></div>
+          <div class="letter-envelope-front"></div>
+          <div class="letter-envelope-flap"></div>
+          <span class="letter-seal">♡</span>
+        </div>
+        <button id="openLetter" class="button button-primary">Open My Letter ✉</button>
+        <article id="letterPaper" class="letter-paper" aria-live="polite">
+          <div class="letter-paper-top">A LITTLE NOTE <span>♡</span></div>
+          <h3>Dear <span id="letterName">you</span>,</h3>
+          <p id="letterText"></p>
+          <div class="letter-sign">with warm wishes,<br><span>someone who cares ♡</span></div>
+          <button id="closeLetter" class="text-button">Fold the letter ↑</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="wish" class="wish-section section-shell">
+      <div class="section-heading reveal">
+        <span class="section-kicker">A WISH JUST FOR YOU</span>
+        <h2>Make a <em>little wish</em></h2>
+        <p>Close your eyes, make a wish, and let the magic happen.</p>
+      </div>
+      <div class="cake-area reveal">
+        <div class="cake-sparkles" aria-hidden="true"><span>✦</span><span>✧</span><span>♡</span><span>✦</span></div>
+        <div class="cake" role="img" aria-label="Kue ulang tahun tiga tingkat dengan lilin">
+          <div class="candle">
+            <div id="flame" class="flame"></div><div id="smoke" class="smoke"></div>
+            <div class="candle-wick"></div>
+          </div>
+          <div class="cake-top"><span class="berry">♥</span><span class="cream-dot"></span><span class="berry">♥</span></div>
+          <div class="cake-tier tier-one"><span class="icing-drip"></span><i>✿</i><i>♡</i><i>✿</i></div>
+          <div class="cake-tier tier-two"><span class="icing-drip"></span><i>♡</i><i>✿</i><i>♡</i></div>
+          <div class="cake-tier tier-three"><span class="icing-drip"></span><i>✿</i><i>♡</i><i>✿</i></div>
+          <div class="cake-plate"></div>
+        </div>
+        <p id="wishMessage" class="wish-message">Make a wish and blow the candle! ♡</p>
+        <div class="cake-actions">
+          <button id="blowCandle" class="button button-primary">Blow the Candle ✨</button>
+          <button id="lightCandle" class="button button-soft" hidden>Light Again ♡</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="secret" class="secret-section section-shell">
+      <div class="secret-card reveal">
+        <button id="giftBoxButton" class="gift-box gift-button" aria-label="Buka kotak hadiah"><span class="gift-lid"></span><span class="gift-ribbon-v"></span><span class="gift-ribbon-h"></span><span class="gift-bow">∞</span><span class="gift-hint">tap to open</span></button>
+        <span class="section-kicker">PSSST... ONE MORE THING</span>
+        <h2>There is one more <em>little secret</em></h2>
+        <p>A tiny message I saved just for you.</p>
+        <button id="unlockSecret" class="button button-primary">Unlock Your Secret Message ♡</button>
+        <div id="secretMessage" class="secret-message" aria-live="polite" hidden></div>
+      </div>
+    </section>
+
+    <section id="final" class="final-section section-shell">
+      <div class="final-content reveal">
+        <div class="final-stars">✦　✧　♡　✧　✦</div>
+        <p class="script-kicker">and one last thing...</p>
+        <h2>Once Again,<br><span>Happy Birthday!</span></h2>
+        <p>Keep shining, keep smiling, and never stop being wonderful.</p>
+        <div class="final-cake" aria-hidden="true">🎂</div>
+        <button id="celebrateAgain" class="button button-soft">Celebrate Again ✨</button>
+        <button id="replay" class="button button-primary">Replay Your Surprise ↻</button>
+        <p class="final-signoff">made with a little love <span>♡</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">a little birthday page for Kia <span>♡</span></footer>
+
+  <audio id="birthdayMusic" src="assets/audio/birthday-music.mp3" preload="metadata" loop></audio>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto" hidden>
+    <button id="lightboxClose" class="lightbox-close" aria-label="Tutup">×</button>
+    <button id="lightboxPrev" class="lightbox-arrow prev" aria-label="Foto sebelumnya">‹</button>
+    <figure><img id="lightboxImage" src="" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
+    <button id="lightboxNext" class="lightbox-arrow next" aria-label="Foto berikutnya">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
